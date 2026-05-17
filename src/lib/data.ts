@@ -23,39 +23,14 @@ export type Member = {
   role: string;
   instrument: string;
   photo?: string;
-  photoPosition?: string;
 };
 
 export const members: Member[] = [
-  {
-    name: "Hilla",
-    role: "Vocals",
-    instrument: "Microphone",
-    photo: "/images/live/live-01.jpg",
-    photoPosition: "55% 25%",
-  },
-  {
-    name: "Julian",
-    role: "Guitar",
-    instrument: "Guitar",
-    photo: "/images/live/live-01.jpg",
-    photoPosition: "32% 35%",
-  },
-  {
-    name: "Paul",
-    role: "Drums",
-    instrument: "Drums",
-    photo: "/images/live/live-01.jpg",
-    photoPosition: "98% 40%",
-  },
-  {
-    name: "James",
-    role: "Bass",
-    instrument: "Bass",
-    photo: "/images/live/live-01.jpg",
-    photoPosition: "8% 35%",
-  },
-  { name: "Matt", role: "Trumpet", instrument: "Trumpet" },
+  { name: "Hilla",  role: "Vocals",    instrument: "Microphone", photo: "/images/members/hilla.jpg" },
+  { name: "Julian", role: "Guitar",    instrument: "Guitar",     photo: "/images/members/julian.jpg" },
+  { name: "Paul",   role: "Drums",     instrument: "Drums",      photo: "/images/members/paul.jpg" },
+  { name: "James",  role: "Bass",      instrument: "Bass",       photo: "/images/members/james.jpg" },
+  { name: "Matt",   role: "Trumpet",   instrument: "Trumpet",    photo: "/images/members/matt.jpg" },
 ];
 
 export type Lineup = {

@@ -35,7 +35,6 @@ export function Members() {
                       fill
                       sizes="(min-width: 1024px) 280px, (min-width: 640px) 33vw, 50vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
-                      style={{ objectPosition: m.photoPosition }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-background/0" />
                     <div className="absolute inset-0 ring-inset ring-1 ring-gold/0 group-hover:ring-gold/40 transition-all duration-500" />
