@@ -2,7 +2,7 @@ import { band, setlist } from "@/lib/data";
 import { SectionLabel } from "./SectionLabel";
 
 const stats = [
-  { value: "6", label: "Piece Band" },
+  { value: "5", label: "Piece Band" },
   { value: setlist.length.toString() + "+", label: "Songs in Set" },
   { value: "2026", label: "Debut EP" },
   { value: "1", label: "Tagline We Live By" },
@@ -16,7 +16,7 @@ export function About() {
           eyebrow="The Story"
           title={
             <>
-              A <span className="text-gold-gradient italic">six-piece</span> from
+              A <span className="text-gold-gradient italic">five-piece</span> from
               the heart of Stanmore.
             </>
           }

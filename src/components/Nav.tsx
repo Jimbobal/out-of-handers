@@ -10,9 +10,9 @@ import { links } from "@/lib/data";
 const navItems = [
   { label: "Music", href: "#music" },
   { label: "Videos", href: "#videos" },
+  { label: "Live", href: "#gallery" },
   { label: "Setlist", href: "#setlist" },
   { label: "Band", href: "#band" },
-  { label: "Lineups", href: "#lineups" },
   { label: "Contact", href: "#contact" },
 ];
 

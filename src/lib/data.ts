@@ -2,9 +2,9 @@ export const band = {
   name: "The Out of Handers",
   tagline: "Feel the Swing. Move to the Beat.",
   location: "Stanmore · North London",
-  formed: "A six-piece jazz, swing, soul and blues band",
+  formed: "A five-piece jazz, swing, soul and blues band",
   bio:
-    "The Out of Handers are a vibrant six-piece jazz and swing band from Stanmore, blending smooth vocals, classic jazz, soul and blues. We bring you timeless standards and modern hits, creating an unforgettable experience at every gig.",
+    "The Out of Handers are a vibrant five-piece jazz and swing band from Stanmore, blending smooth vocals, classic jazz, soul and blues. We bring you timeless standards and modern hits, creating an unforgettable experience at every gig.",
   email: "Theoutofhanders@gmail.com",
 } as const;
 
@@ -16,22 +16,45 @@ export const links = {
   spotify: "https://open.spotify.com/artist/0RCfSINeAFphckCtSs3DUr",
   appleMusic:
     "https://music.apple.com/gb/album/the-out-of-handers-ep/1883848527",
-  lemonrock: "https://lemonrock.com/outofhanders",
-  gigpig: "https://app.gigpig.uk/artists/profiles/4791",
 } as const;
 
 export type Member = {
   name: string;
   role: string;
   instrument: string;
+  photo?: string;
+  photoPosition?: string;
 };
 
 export const members: Member[] = [
-  { name: "Hilla", role: "Vocals", instrument: "Microphone" },
-  { name: "Julian", role: "Guitar", instrument: "Guitar" },
-  { name: "Paul", role: "Drums", instrument: "Drums" },
-  { name: "James", role: "Bass", instrument: "Bass" },
-  { name: "Nigel", role: "Saxophone", instrument: "Saxophone" },
+  {
+    name: "Hilla",
+    role: "Vocals",
+    instrument: "Microphone",
+    photo: "/images/live/live-01.jpg",
+    photoPosition: "55% 25%",
+  },
+  {
+    name: "Julian",
+    role: "Guitar",
+    instrument: "Guitar",
+    photo: "/images/live/live-01.jpg",
+    photoPosition: "32% 35%",
+  },
+  {
+    name: "Paul",
+    role: "Drums",
+    instrument: "Drums",
+    photo: "/images/live/live-01.jpg",
+    photoPosition: "98% 40%",
+  },
+  {
+    name: "James",
+    role: "Bass",
+    instrument: "Bass",
+    photo: "/images/live/live-01.jpg",
+    photoPosition: "8% 35%",
+  },
   { name: "Matt", role: "Trumpet", instrument: "Trumpet" },
 ];
 
@@ -58,10 +81,10 @@ export const lineups: Lineup[] = [
     ideal: "Cocktail parties · Restaurants · Weddings",
   },
   {
-    size: "Six-Piece",
+    size: "Five-Piece",
     title: "Full Swing · Dance Floor",
     description:
-      "The full horn-led lineup — vocals, guitar, drums, bass, sax and trumpet. Made to fill a dance floor.",
+      "The full lineup — vocals, guitar, drums, bass and trumpet. Made to fill a dance floor.",
     ideal: "Weddings · Corporate events · Festivals",
   },
 ];

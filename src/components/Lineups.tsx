@@ -10,7 +10,7 @@ export function Lineups() {
           eyebrow="Pick Your Sound"
           title={
             <>
-              Duo, trio, or the <span className="italic text-gold">full six-piece</span>.
+              Duo, trio, or the <span className="italic text-gold">full five-piece</span>.
             </>
           }
           description="Tailored to the room and the moment. Subtle and intimate, lounge-cool, or full dance-floor swing — your call."

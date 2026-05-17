@@ -1,6 +1,7 @@
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { Gallery } from "@/components/Gallery";
 import { Hero } from "@/components/Hero";
 import { Lineups } from "@/components/Lineups";
 import { Marquee } from "@/components/Marquee";
@@ -21,6 +22,7 @@ export default function Home() {
         <About />
         <Music />
         <Videos />
+        <Gallery />
         <Testimonial />
         <Members />
         <Lineups />

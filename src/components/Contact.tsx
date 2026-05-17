@@ -18,11 +18,6 @@ const socials = [
   { Icon: InstagramIcon, href: links.instagram, label: "Instagram" },
 ];
 
-const booking = [
-  { label: "Lemonrock", href: links.lemonrock, hint: "Public gig calendar" },
-  { label: "GigPig", href: links.gigpig, hint: "Venue booking platform" },
-];
-
 export function Contact() {
   return (
     <section id="contact" className="relative py-24 sm:py-32 grain">
@@ -51,7 +46,7 @@ export function Contact() {
               </a>
               <p className="mt-5 text-foreground-muted leading-relaxed">
                 The fastest way to get a quote. Send us the date, the venue, the
-                lineup you&apos;re interested in (duo, trio, six-piece) and
+                lineup you&apos;re interested in (duo, trio, five-piece) and
                 anything you&apos;d love to hear on the night.
               </p>
 
@@ -66,52 +61,28 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="flex flex-col gap-6">
-            <div className="rounded-2xl border border-border bg-background-elevated p-8">
-              <div className="label-deco mb-4">Also Bookable Via</div>
-              <ul className="space-y-3">
-                {booking.map((b) => (
-                  <li key={b.label}>
-                    <a
-                      href={b.href}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="group flex items-center justify-between p-4 rounded-xl border border-border/60 hover:border-gold/60 hover:bg-background-card transition-all"
-                    >
-                      <div>
-                        <div className="font-display text-xl text-foreground">
-                          {b.label}
-                        </div>
-                        <div className="text-sm text-foreground-muted">
-                          {b.hint}
-                        </div>
-                      </div>
-                      <ArrowIcon className="w-5 h-5 text-foreground-subtle group-hover:text-gold group-hover:translate-x-1 transition-all" />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="rounded-2xl border border-border bg-background-elevated p-8">
-              <div className="label-deco mb-5">Follow the Band</div>
-              <div className="flex flex-wrap gap-3">
-                {socials.map(({ Icon, href, label }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    aria-label={label}
-                    className="group flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-border hover:border-gold/60 hover:bg-background-card transition-all"
-                  >
-                    <Icon className="w-4 h-4 text-foreground-muted group-hover:text-gold transition-colors" />
-                    <span className="text-sm text-foreground-muted group-hover:text-gold transition-colors">
-                      {label}
-                    </span>
-                  </a>
-                ))}
-              </div>
+          <div className="rounded-2xl border border-border bg-background-elevated p-8 sm:p-12 flex flex-col justify-center">
+            <div className="label-deco mb-5">Follow the Band</div>
+            <p className="text-foreground-muted mb-7 leading-relaxed">
+              For the latest sets, gigs and behind-the-scenes — find us on
+              your platform of choice.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              {socials.map(({ Icon, href, label }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label={label}
+                  className="group flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-border hover:border-gold/60 hover:bg-background-card transition-all"
+                >
+                  <Icon className="w-4 h-4 text-foreground-muted group-hover:text-gold transition-colors" />
+                  <span className="text-sm text-foreground-muted group-hover:text-gold transition-colors">
+                    {label}
+                  </span>
+                </a>
+              ))}
             </div>
           </div>
         </div>

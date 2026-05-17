@@ -56,7 +56,7 @@ export function Hero() {
             className="mt-6 max-w-xl text-base sm:text-lg text-foreground-muted leading-relaxed fade-up"
             style={{ animationDelay: "0.55s" }}
           >
-            A six-piece jazz and swing band from {band.location}. Timeless standards
+            A five-piece jazz and swing band from {band.location}. Timeless standards
             and modern hits, played with the warmth of a back-room speakeasy and
             the polish of a Soho supper club.
           </p>

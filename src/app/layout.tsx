@@ -36,11 +36,11 @@ export const metadata: Metadata = {
     template: "%s · The Out of Handers",
   },
   description:
-    "A six-piece jazz and swing band from Stanmore, blending smooth vocals, classic standards, soul and blues. Available as a duo, trio or full six-piece.",
+    "A five-piece jazz and swing band from Stanmore, blending smooth vocals, classic standards, soul and blues. Available as a duo, trio or full five-piece.",
   openGraph: {
     title: "The Out of Handers",
     description:
-      "Feel the Swing. Move to the Beat. A six-piece jazz and swing band from Stanmore.",
+      "Feel the Swing. Move to the Beat. A five-piece jazz and swing band from Stanmore.",
     type: "website",
     locale: "en_GB",
     images: ["/images/band-photo.jpg"],

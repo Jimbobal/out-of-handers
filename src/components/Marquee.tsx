@@ -4,10 +4,10 @@ const words = [
   "Soul",
   "Blues",
   "Standards",
-  "Six-Piece",
+  "Five-Piece",
   "North London",
   "Smooth Vocals",
-  "Live Horns",
+  "Live Brass",
   "Dance Floor",
 ];
 
